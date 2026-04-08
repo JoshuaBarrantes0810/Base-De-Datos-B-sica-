@@ -1,0 +1,9 @@
+app\DatabaseConnection.class
+Model\Producto.class
+Model\Factura.class
+Model\Cliente.class
+Data\FacturaDAO.class
+ConexionBD\Conexion.class
+Data\ProductoDAO.class
+Data\ClienteDAO.class
+Model\DetalleFactura.class
